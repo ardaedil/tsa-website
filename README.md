@@ -44,7 +44,7 @@ The first newsletter in the list is featured. Each entry has `id`, `title`, `dat
 
 ### Contact and subscriptions
 
-The current contact is **Arda Edil (President), ardaedil@umich.edu**, taken from the supplied authorized list. Change `contactEmail` and `contactName` if TSA should use a shared inbox. Set optional `instagramUrl` or `communityUrl` when confirmed; absent links are omitted.
+The shared contact is **TSA Board, turkishboard@umich.edu**. General inquiries and newsletter requests use this inbox through `contactEmail` and `contactName`; individual board cards retain each member's email. Set optional `instagramUrl` or `communityUrl` when confirmed; absent links are omitted.
 
 This site has no email backend or mailing-list provider. Contact and newsletter-request forms create a **mailto draft** in the visitor's email app. Visitors must send the draft themselves; no message delivery or subscription is claimed. Both forms have direct email fallbacks. Connect a service later if automatic submissions or subscriptions are desired.
 

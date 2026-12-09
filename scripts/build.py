@@ -133,7 +133,7 @@ def newsletter():
 
 
 def join():
-    channels = f'<a href="mailto:{e(DATA["contactEmail"])}">{e(DATA["contactEmail"])}</a><p>{e(DATA["contactName"])} · President</p>'
+    channels = f'<a href="mailto:{e(DATA["contactEmail"])}">{e(DATA["contactEmail"])}</a><p>{e(DATA["contactName"])}</p>'
     for key, label in [('instagramUrl', 'Instagram'), ('communityUrl', 'Community chat')]:
         if DATA.get(key):
             if not DATA[key].startswith('https://'):
