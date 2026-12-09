@@ -96,5 +96,40 @@
     "width": 900,
     "height": 1600,
     "bytes": 256840
+  },
+  {
+    "asset": "assets/images/board/besim-yucel.webp",
+    "sourceFile": "Besim John Yucel Headshot .jpg",
+    "width": 800,
+    "height": 800,
+    "bytes": 47340
+  },
+  {
+    "asset": "assets/images/board/poyraz-canbek.webp",
+    "sourceFile": "Poyraz Canbek Headshot.jpeg",
+    "width": 800,
+    "height": 800,
+    "bytes": 37158
+  },
+  {
+    "asset": "assets/images/board/eda-deniz-gur.webp",
+    "sourceFile": "Eda Deniz Gur Headshot.JPG",
+    "width": 800,
+    "height": 800,
+    "bytes": 56840
+  },
+  {
+    "asset": "assets/images/board/kerim-onder-ulucay.webp",
+    "sourceFile": "IMG_0021.jpeg",
+    "width": 800,
+    "height": 800,
+    "bytes": 23012
+  },
+  {
+    "asset": "assets/images/board/alara-onur.webp",
+    "sourceFile": "IMG_3718.JPG",
+    "width": 800,
+    "height": 800,
+    "bytes": 82058
   }
 ]

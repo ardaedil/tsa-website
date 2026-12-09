@@ -90,7 +90,7 @@ def board():
     cards = []
     for member in DATA['board']:
         initials = member['name'].split()[0][0] + member['name'].split()[-1][0]
-        portrait = (f'<img class="portrait" src="{asset(member["photo"])}" alt="{e(member["name"])}" loading="lazy">' if member['photo']
+        portrait = (f'<img class="portrait" src="{asset(member["photo"])}" alt="{e(member["name"])}" width="800" height="800" loading="lazy">' if member['photo']
                     else f'<div class="portrait-placeholder" role="img" aria-label="Portrait of {e(member["name"])} coming soon"><span class="initials" aria-hidden="true">{e(initials)}</span><small>Portrait coming soon</small></div>')
         bio = f'<p class="member-bio">{e(member["bio"])}</p>' if member.get('bio') else ''
         cards.append(f'''<article class="board-member">{portrait}<h2>{e(member['name'])}</h2><div class="member-role">{e(member['role'])}</div>

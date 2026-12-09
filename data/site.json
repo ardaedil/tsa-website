@@ -25,7 +25,7 @@
       "name": "Besim Yucel",
       "role": "Treasurer",
       "email": "byucel@umich.edu",
-      "photo": null,
+      "photo": "assets/images/board/besim-yucel.webp",
       "bio": ""
     },
     {
@@ -39,14 +39,14 @@
       "name": "Poyraz Canbek",
       "role": "Social Chair",
       "email": "poyraz@umich.edu",
-      "photo": null,
+      "photo": "assets/images/board/poyraz-canbek.webp",
       "bio": ""
     },
     {
       "name": "Eda Deniz Gur",
       "role": "Cultural Chair",
       "email": "edeniz@umich.edu",
-      "photo": null,
+      "photo": "assets/images/board/eda-deniz-gur.webp",
       "bio": ""
     },
     {
@@ -60,14 +60,14 @@
       "name": "Alara Onur",
       "role": "Outreach Chair",
       "email": "aonur@umich.edu",
-      "photo": null,
+      "photo": "assets/images/board/alara-onur.webp",
       "bio": ""
     },
     {
       "name": "Kerim Onder Ulucay",
       "role": "Finance Chair",
       "email": "ulucay@umich.edu",
-      "photo": null,
+      "photo": "assets/images/board/kerim-onder-ulucay.webp",
       "bio": ""
     }
   ],
